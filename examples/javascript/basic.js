@@ -15,7 +15,8 @@ async function callTaxIDValidatorAPI() {
   try {
     // Query parameters
     const params &#x3D; new URLSearchParams({
-            taxid: &#x27;123-45-6789&#x27;
+            taxid: &#x27;123-45-6789&#x27;,
+            type: &#x27;ein&#x27;
         });
 
     const response = await fetch(`${API_URL}?${params}`, {

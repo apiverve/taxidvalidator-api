@@ -18,7 +18,7 @@ def call_taxidvalidator_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;taxid&#x27;: &#x27;123-45-6789&#x27;}
+        params &#x3D; {&#x27;taxid&#x27;: &#x27;123-45-6789&#x27;, &#x27;type&#x27;: &#x27;ein&#x27;}
 
         headers = {
             'x-api-key': API_KEY

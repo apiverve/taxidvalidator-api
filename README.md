@@ -31,7 +31,8 @@ The Tax ID Validator API provides a simple, reliable way to integrate tax id val
 async function callTaxIDValidatorAPI() {
     try {
         const params = new URLSearchParams({
-            taxid: '123-45-6789'
+            taxid: '123-45-6789',
+            type: 'ein'
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/taxidvalidator?${params}`, {
@@ -54,7 +55,7 @@ callTaxIDValidatorAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/taxidvalidator?taxid=123-45-6789" \
+curl -X GET "https://api.apiverve.com/v1/taxidvalidator?taxid=123-45-6789&type=ein" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 

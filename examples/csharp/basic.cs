@@ -30,7 +30,7 @@ namespace APIVerve.Examples
                 client.DefaultRequestHeaders.Add("x-api-key", API_KEY);
 
                 // Query parameters
-                var queryParams &#x3D; new Dictionary&lt;string, string&gt; { [&quot;taxid&quot;] &#x3D; &quot;123-45-6789&quot; };
+                var queryParams &#x3D; new Dictionary&lt;string, string&gt; { [&quot;taxid&quot;] &#x3D; &quot;123-45-6789&quot;, [&quot;type&quot;] &#x3D; &quot;ein&quot; };
 
                 var queryString = string.Join("&",
                     queryParams.Select(kvp => $"{kvp.Key}={Uri.EscapeDataString(kvp.Value)}"));
