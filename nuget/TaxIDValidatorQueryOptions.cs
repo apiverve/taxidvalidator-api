@@ -15,5 +15,11 @@ namespace APIVerve.API.TaxIDValidator
         /// </summary>
         [JsonProperty("taxid")]
         public string Taxid { get; set; }
+
+        /// <summary>
+        /// Optional: skip auto-detection and validate as this type (ssn, ein or itin). Use it for unformatted EINs, which otherwise read as SSNs
+        /// </summary>
+        [JsonProperty("type")]
+        public string Type { get; set; }
     }
 }
