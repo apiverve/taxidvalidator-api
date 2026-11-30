@@ -35,7 +35,10 @@ require 'apiverve_taxidvalidator'
 client = APIVerve::Taxidvalidator::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
-response = client.execute({ taxid: "123-45-6789" })
+response = client.execute({
+  taxid: "123-45-6789",
+  type: "ein"
+})
 
 # Print the response
 puts response
@@ -46,7 +49,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ taxid: "123-45-6789" })
+  response = client.execute({ taxid: "123-45-6789", type: "ein" })
   puts response["data"]
 rescue APIVerve::Taxidvalidator::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"

@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Taxidvalidator::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ taxid: "123-45-6789" })
+    #   response = client.execute({ taxid: "123-45-6789", type: "ein" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/taxidvalidator?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'taxid' => { type: 'string', required: true } }
+      VALIDATION_RULES = { 'taxid' => { type: 'string', required: true }, 'type' => { type: 'string', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
