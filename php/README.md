@@ -27,7 +27,10 @@ use APIVerve\Taxidvalidator\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['taxid' => '123-45-6789']);
+$response = $client->execute([
+    'taxid' => '123-45-6789',
+    'type' => 'ein'
+]);
 
 // Print the response
 print_r($response);
@@ -42,7 +45,7 @@ use APIVerve\Taxidvalidator\Exceptions\APIException;
 use APIVerve\Taxidvalidator\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['taxid' => '123-45-6789']);
+    $response = $client->execute(['taxid' => '123-45-6789', 'type' => 'ein']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());

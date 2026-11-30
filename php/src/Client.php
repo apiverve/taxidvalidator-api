@@ -15,7 +15,7 @@ use APIVerve\Taxidvalidator\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['taxid' => '123-45-6789']);
+ * $response = $client->execute(['taxid' => '123-45-6789', 'type' => 'ein']);
  * print_r($response);
  * ```
  *
@@ -34,7 +34,8 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'taxid' => ['type' => 'string', 'required' => true]
+        'taxid' => ['type' => 'string', 'required' => true],
+        'type' => ['type' => 'string', 'required' => false]
     ];
 
     /**
