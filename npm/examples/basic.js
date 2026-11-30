@@ -15,7 +15,8 @@ const api = new taxidvalidatorAPI({
 
 // Example query
 var query = {
-  taxid: "123-45-6789"
+  taxid: "123-45-6789",
+  type: "ein"
 };
 
 // Make the API request using callback

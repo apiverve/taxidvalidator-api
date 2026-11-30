@@ -30,7 +30,7 @@ class taxidvalidatorWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/taxidvalidator';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"taxid":{"type":"string","required":true}};
+        this.validationRules = {"taxid":{"type":"string","required":true},"type":{"type":"string","required":false}};
     }
 
     /**
